@@ -8,12 +8,13 @@ Research manuscripts, PDFs, and citation information.
 
 ## 成果一览
 
-已收录 **2 篇文章**。
+已收录 **3 篇文章**。
 
 | 成果 | 简介 | 资料入口 |
 | --- | --- | --- |
 | Waring decompositions of a product of quadrics in disjoint variables | 研究不交变量下两个非退化复二次型乘积的 Waring 分解，讨论 Waring 秩、极小 apolar 点集与 Waring locus。 | [介绍](projects/waring-product-of-quadrics/README.md) · [PDF](projects/waring-product-of-quadrics/paper.pdf) · [引用](projects/waring-product-of-quadrics/CITATION.bib) |
 | Characteristic subgroups and outer commutator identities | 研究有限指数子群所满足的外交换子恒等式，讨论相应特征子群的指数界，以及相关界的最优性。 | [介绍](projects/characteristic-subgroups-outer-commutators/README.md) · [PDF](projects/characteristic-subgroups-outer-commutators/paper.pdf) · [引用](projects/characteristic-subgroups-outer-commutators/CITATION.bib) |
+| Dimensions of spaces of finite multiple zeta values | 研究有限多重 zeta 值空间的维数下界，讨论固定权重、固定或增长深度下的估计，以及限制素数集合后的情形。 | [介绍](projects/finite-multiple-zeta-dimensions/README.md) · [PDF](projects/finite-multiple-zeta-dimensions/paper.pdf) · [引用](projects/finite-multiple-zeta-dimensions/CITATION.bib) |
 
 [全部成果目录](projects/README.md)
 
@@ -30,7 +31,11 @@ research/
     │   ├── README.md
     │   ├── paper.pdf
     │   └── CITATION.bib
-    └── characteristic-subgroups-outer-commutators/
+    ├── characteristic-subgroups-outer-commutators/
+    │   ├── README.md
+    │   ├── paper.pdf
+    │   └── CITATION.bib
+    └── finite-multiple-zeta-dimensions/
         ├── README.md
         ├── paper.pdf
         └── CITATION.bib
